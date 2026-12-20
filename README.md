@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-banner.svg" alt="God of Small Things — shape worlds and inspire civilizations" width="100%" />
+  <img src="assets/project-house-game-hero.webp" alt="God of Small Things — shape worlds and inspire civilizations" width="100%" />
 </p>
 
 <h1 align="center">God of Small Things</h1>
