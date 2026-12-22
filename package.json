@@ -21,7 +21,7 @@
     "browser-game"
   ],
   "devDependencies": {
-    "@playwright/test": "1.62.0"
+    "@playwright/test": "1.66.1"
   },
   "license": "MIT",
   "engines": {
